@@ -14,7 +14,7 @@ Mở thư mục bằng VS Code → chuột phải `index.html` → **Open with L
 | Mật mã, dòng gợi ý | `passcode`, `hint` |
 | Tiêu đề màn khóa, ảnh polaroid | `lockTitle`, `lockPhoto` |
 | Lá thư | `letterTitle`, `letterParagraphs`, `letterSign`, `openGiftLabel` |
-| Nhạc | đặt file vào `assets/music.mp3` (hoặc sửa `music`) |
+| Nhạc | `assets/music.mp3`: bản nhạc Noel không lời, giai điệu tự sáng tác, lặp liền mạch (~65 giây). Muốn đổi thì thay file này (hoặc sửa `music`) |
 | Nút bật/tắt nhạc | `showMusicButton: true` |
 | Tự highlight ảnh | `autoHighlightEvery: 5` (giây), `0` = chỉ khi bấm |
 
