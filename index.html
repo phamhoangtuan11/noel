@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Merry Christmas 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600&family=Lora:ital,wght@1,400;1,700&family=Playfair+Display:wght@700&display=swap&subset=vietnamese" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-state="LOCK">
+  <canvas id="stage"></canvas>
+
+  <!-- MÀN KHÓA -->
+  <div id="lock" class="lock">
+    <div class="lock-card" id="lockCard" role="dialog" aria-labelledby="lockTitle">
+      <svg class="holly" viewBox="0 0 40 30" aria-hidden="true">
+        <path d="M20 16 C 12 6, 4 10, 2 6 C 6 14, 3 18, 8 20 C 12 19, 16 20, 20 16Z" fill="#2f9a57"/>
+        <path d="M20 16 C 28 6, 36 10, 38 6 C 34 14, 37 18, 32 20 C 28 19, 24 20, 20 16Z" fill="#3db06a"/>
+        <circle cx="17" cy="18" r="3.4" fill="#e8304a"/><circle cx="23" cy="18.5" r="3.4" fill="#d4213c"/><circle cx="20" cy="22.5" r="3.2" fill="#f03e57"/>
+        <circle cx="16" cy="17" r="1" fill="#fff" opacity=".7"/>
+      </svg>
+      <h1 class="lock-title" id="lockTitle"></h1>
+      <div class="lock-body">
+        <div class="lock-left">
+          <div class="polaroid">
+            <div class="polaroid-img" id="lockPhoto"><span class="ph-heart">♡</span></div>
+            <span class="sparkle">✦</span>
+            <span class="heart-btn" aria-hidden="true">♥</span>
+          </div>
+        </div>
+        <div class="lock-right">
+          <div class="pin-display">
+            <svg class="pin-lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="hint" id="hint"></div>
+          <div class="keypad" id="keypad"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LÁ THƯ -->
+  <div id="letterLayer" class="letter-layer">
+    <div class="letter-overlay"></div>
+    <div class="letter" id="letter" role="dialog" aria-labelledby="letterTitle">
+      <button type="button" class="letter-close" id="letterClose" aria-label="Đóng">✕</button>
+      <h2 class="letter-title" id="letterTitle"></h2>
+      <div class="letter-divider"><span></span><b>❄</b><span></span></div>
+      <div class="letter-body" id="letterBody"></div>
+      <div class="letter-sign" id="letterSign"></div>
+      <button type="button" class="gift-btn" id="giftBtn"></button>
+    </div>
+  </div>
+
+  <!-- NÚT TRÒN ĐÁY (✉ ở cảnh Noel / 🎄 ở quả cầu) -->
+  <button type="button" id="bottomBtn" class="bottom-btn" aria-label="Mở thư">
+    <svg class="ic-mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.8" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <svg class="ic-tree" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l4.2 6h-2.4l3.8 5.2h-2.6l4 5.3H5l4-5.3H6.4l3.8-5.2H7.8z" fill="var(--tree-icon)"/><rect x="10.8" y="19" width="2.4" height="2.8" fill="#b07a4a"/></svg>
+  </button>
+
+  <button type="button" id="musicBtn" class="music-btn" aria-label="Bật/tắt nhạc" hidden>♪</button>
+  <div id="debug" class="debug" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/visual-spec.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/shapes.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/scene-xmas.js"></script>
+  <script src="js/lock.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/sphere.js"></script>
+  <script src="js/transition.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/debug.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
